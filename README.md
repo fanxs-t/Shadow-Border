@@ -1,3 +1,5 @@
+
+
 # Shadow-Border
 被动漏洞扫描系统 Passive Vulnerability Scanning
 
@@ -16,7 +18,7 @@ Shadow Border是个被动扫描框架，用于渗透测试中的被动扫描、�
 5. 扫描结果存入Redis，在Web页面展示。
 
 使用：
-1. 运行ShadowBorder脚本，登录后，对scanner进行设置。设置允许扫描和镜像的请求http method，请求域名白名单，黑名单，redis账号，管理页面账号等数据。
+1. 运行ShadowBorder.py脚本，登录后，对scanner进行设置。设置允许扫描和镜像的请求http method，请求域名白名单，黑名单，redis账号，管理页面账号等数据。
 ![image](http://148.70.228.11/upload/0609016cd9b2f252dbadbb5bcb6d88dc.png)
 2. 测试时设置Burp代理，加载Shadow Border插件，将请求镜像发送到Redis:
 ![image](http://148.70.228.11/upload/1d55900a28e9e3e4569954a3dc6c2f88.png)
